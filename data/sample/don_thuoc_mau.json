@@ -1,0 +1,47 @@
+{
+  "visit_date": "18/07/2026",
+  "diagnosis_text": "Triệu chứng hô hấp trên — nội dung minh hoạ",
+  "ocr_blocks": [
+    {"label": "medicine", "name": "Paracetamol 500 mg", "quantity": "10 viên", "instruction": "Uống theo chỉ định ghi trên đơn"},
+    {"label": "medicine", "name": "Dung dịch nước muối sinh lý", "quantity": "01 chai", "instruction": "Dùng theo hướng dẫn của nhân viên y tế"},
+    {"label": "medicine", "name": "Vitamin C", "quantity": "10 viên", "instruction": "Uống theo chỉ định ghi trên đơn"}
+  ],
+  "medicine_guides": [
+    {
+      "medicine_name": "Paracetamol 500 mg",
+      "category": "Thuốc giảm đau, hạ sốt · hoạt chất acetaminophen/paracetamol",
+      "plain_language": "Tên và hàm lượng được tách từ đơn để đối chiếu với đúng hộp thuốc. Paracetamol còn có thể xuất hiện trong các thuốc phối hợp nên cần kiểm tra hoạt chất trên nhãn.",
+      "reference_dose": "Nhãn tham chiếu acetaminophen 500 mg (Mỹ): người từ 12 tuổi trở lên, 2 viên mỗi 6 giờ khi cần; tối đa 6 viên (3.000 mg) trong 24 giờ.",
+      "dose_context": "Đây là liều trên một nhãn sản phẩm tham chiếu, không phải liều được cá nhân hoá và không thay thế liều ghi trên đơn của bạn.",
+      "prescription_check": "Đối chiếu số viên, số lần, thời điểm dùng và tổng lượng paracetamol từ mọi thuốc đang sử dụng.",
+      "safety_reminder": "Không dùng đồng thời nhiều thuốc có acetaminophen/paracetamol; hỏi bác sĩ/dược sĩ nếu có bệnh gan, đang dùng warfarin, đang mang thai/cho con bú hoặc chưa chắc chắn.",
+      "source_name": "DailyMed — Acetaminophen USP 500 mg, Drug Facts",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=aba26f0a-94e4-4919-a3b0-033e3a9598ef",
+      "source_checked": "Tra cứu nguồn: 29/07/2026"
+    },
+    {
+      "medicine_name": "Dung dịch nước muối sinh lý",
+      "category": "Dung dịch saline · cần xác nhận dạng bào chế và đường dùng",
+      "plain_language": "Cùng tên “nước muối sinh lý” có thể là xịt/rửa mũi, nhỏ mắt, vệ sinh ngoài da hoặc dạng dùng khác. Tên chung không đủ để suy ra cách dùng.",
+      "reference_dose": "Chưa hiển thị liều tham khảo: cần biết chính xác sản phẩm và đường dùng trước khi tra cứu liều.",
+      "dose_context": "Ví dụ, tài liệu về xịt saline mũi có thể không áp dụng cho dung dịch nhỏ mắt hay chế phẩm dùng theo đường khác.",
+      "prescription_check": "Đối chiếu dạng bào chế, mục đích dùng, vị trí dùng và hướng dẫn trên bao bì/đơn gốc.",
+      "safety_reminder": "Không tự áp dụng hướng dẫn của một dạng saline sang dạng khác. Hỏi dược sĩ khi nhãn không nêu rõ đường dùng.",
+      "source_name": "MedlinePlus — Saline nasal washes",
+      "source_url": "https://medlineplus.gov/ency/patientinstructions/000801.htm",
+      "source_checked": "Tra cứu nguồn: 29/07/2026"
+    },
+    {
+      "medicine_name": "Vitamin C",
+      "category": "Vitamin/vi chất · acid ascorbic",
+      "plain_language": "Vitamin C là một chất dinh dưỡng; mức khuyến nghị dinh dưỡng không đồng nghĩa với liều của viên bổ sung hoặc liều được kê trong từng trường hợp.",
+      "reference_dose": "Khuyến nghị dinh dưỡng (RDA) cho người lớn: nam 90 mg/ngày, nữ 75 mg/ngày; ngưỡng dung nạp tối đa cho người lớn là 2.000 mg/ngày từ mọi nguồn.",
+      "dose_context": "RDA/UL là giá trị dinh dưỡng tham khảo của NIH, không phải chỉ dẫn thay thế cho đơn thuốc hoặc cho từng sản phẩm vitamin C.",
+      "prescription_check": "Đối chiếu hàm lượng mỗi viên, số viên, tổng lượng mỗi ngày và các sản phẩm bổ sung khác đang dùng.",
+      "safety_reminder": "Liều cao có thể gây rối loạn tiêu hoá; người có bệnh nền, đang điều trị ung thư hoặc dùng thuốc khác nên hỏi nhân viên y tế.",
+      "source_name": "NIH Office of Dietary Supplements — Vitamin C Fact Sheet",
+      "source_url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/",
+      "source_checked": "Tra cứu nguồn: 29/07/2026"
+    }
+  ]
+}

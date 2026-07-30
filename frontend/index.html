@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Đơn Thuốc Rõ — trích xuất và giải thích thông tin trên hóa đơn thuốc" />
+    <title>Đơn Thuốc Rõ | PiTA Team</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/medicine-clarity.css?v=20260729-1" />
+    <link rel="stylesheet" href="assets/medicine-reference.css?v=20260729-1" />
+  </head>
+  <body>
+    <header class="nav-shell"><a class="brand" href="#top"><span class="brand-icon">+</span><span>Đơn Thuốc <b>Rõ</b></span></a><nav><a href="#demo">Trải nghiệm</a><a href="#insight">Giá trị</a><a href="#safety">An toàn</a></nav><span class="team-label">PiTA Team</span></header>
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy"><p class="kicker">OCR + THÔNG TIN THUỐC DỄ HIỂU</p><h1>Đừng để một<br /><span>đơn thuốc khó đọc</span><br />trở thành rào cản.</h1><p class="hero-text">Đơn Thuốc Rõ chuyển ảnh hóa đơn thuốc thành danh sách dễ đối chiếu: tên thuốc, số lượng, cách dùng được ghi nhận và những điểm cần kiểm tra trước khi sử dụng.</p><div class="hero-actions"><button class="primary" id="hero-demo">Xem đơn mẫu <span>↓</span></button><a href="#insight">Vì sao bài toán này quan trọng?</a></div><div class="trust-row"><span>Không lưu ảnh trong demo</span><span>Không tự kê đơn</span><span>Luôn cần đối chiếu đơn gốc</span></div></div>
+        <div class="hero-visual" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="scan-card"><div class="scan-top"><span>ĐƠN THUỐC · ĐÃ ĐỌC</span><i></i></div><div class="scan-title">3 mục thuốc<br />đã được làm rõ</div><div class="scan-lines"><p><b>01</b> Paracetamol <em>10 viên</em></p><p><b>02</b> Nước muối sinh lý <em>01 chai</em></p><p><b>03</b> Vitamin C <em>10 viên</em></p></div><div class="scan-chip">✓ Có thể đối chiếu</div></div></div>
+      </section>
+      <section class="insight-section" id="insight"><div class="section-heading"><p class="kicker">INSIGHT SẢN PHẨM</p><h2>Từ “đọc được chữ”<br />đến <span>hiểu được đơn.</span></h2></div><div class="insight-grid"><article><span>01</span><h3>Giảm sự mơ hồ</h3><p>Chuyển từng dòng trên hóa đơn thành tên thuốc, số lượng và phần cách dùng để người dùng không phải tự đoán ý nghĩa.</p></article><article><span>02</span><h3>Đặt an toàn lên trước</h3><p>Mọi thông tin đều được hiển thị như nội dung cần đối chiếu, không thay thế bác sĩ/dược sĩ hoặc tự tạo liều dùng.</p></article><article><span>03</span><h3>Hỗ trợ người chăm sóc</h3><p>Người dùng và người thân có một bản đọc rõ ràng để hỏi đúng câu hỏi khi nhận thuốc hay quay lại cơ sở y tế.</p></article></div></section>
+      <section class="demo-section" id="demo"><div class="demo-heading"><div><p class="kicker">TRẢI NGHIỆM TƯƠNG TÁC</p><h2>Xem cách một đơn<br />được <span>làm rõ.</span></h2></div><button class="primary" id="load-demo">Chạy đơn mẫu <span>→</span></button></div><div class="workbench"><section class="receipt-panel"><div class="panel-tag">01 · ẢNH / HÓA ĐƠN GỐC</div><div class="receipt-sheet" id="receipt-sheet"><p class="receipt-kind">ĐƠN THUỐC MINH HOẠ</p><div class="receipt-rule"></div><p class="receipt-date">Ngày khám <b>—</b></p><div class="receipt-placeholder"><span></span><span></span><span></span></div><p class="receipt-footer">Nạp đơn mẫu để bắt đầu trích xuất.</p></div><label class="upload-zone" for="receipt-file"><input id="receipt-file" type="file" accept="image/png,image/jpeg,image/webp" /><span>＋</span><div><b>Xem trước ảnh cục bộ</b><small>Ảnh không được gửi tới server trong bản demo.</small></div></label></section><section class="clarity-panel"><div class="panel-tag">02 · BẢN ĐỌC & THÔNG TIN ĐỐI CHIẾU <em id="run-state">Sẵn sàng</em></div><div id="empty-state" class="empty-state"><div class="empty-mark">✦</div><h3>Một bản đọc rõ ràng<br />bắt đầu từ <span>đơn gốc.</span></h3><p>Chạy đơn mẫu để xem kết quả trích xuất và thẻ thông tin giúp hiểu từng mục thuốc.</p></div><div id="result-state" hidden><div class="result-summary"><div><p id="visit-date">—</p><h3 id="diagnosis-text">—</h3></div><span class="status-pill">Đã trích xuất</span></div><div id="medicine-list" class="medicine-list"></div><div class="guide-head"><h3>Thông tin để hiểu & đối chiếu</h3><p>Không phải chỉ định y khoa</p></div><div id="guide-list" class="guide-list"></div></div></section></div></section>
+      <section class="safety-section" id="safety"><div class="safety-symbol">!</div><div><p class="kicker">NGUYÊN TẮC AN TOÀN</p><h2>Giúp hiểu đơn,<br />không thay người kê đơn.</h2></div><p>Ứng dụng chỉ tổ chức lại nội dung trích xuất và nhắc các điểm cần kiểm tra. Không thay đổi thuốc, liều lượng hay thời điểm dùng. Khi thiếu thông tin, đang dùng thuốc khác hoặc có bệnh nền, hãy hỏi bác sĩ/dược sĩ.</p></section>
+    </main><footer><span>ĐƠN THUỐC RÕ</span> · PI<span>TA</span> TEAM · BẢN MINH HOẠ KỸ THUẬT</footer><script src="assets/medicine-clarity.js?v=20260729-1"></script>
+  </body>
+</html>
